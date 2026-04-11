@@ -1,1 +1,1 @@
-if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Program%20Files/Git/tremor-app/sw.js', { scope: '/Program%20Files/Git/tremor-app/' })})}
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/tremor-app/sw.js', { scope: '/tremor-app/' })})}
